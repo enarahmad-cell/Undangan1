@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Ahmad & Septiani</title>
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; background: #0b0b0b; color: #fff; overflow-x: hidden; }
+
+        /* Header Utama Langsung Muncul */
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=1000') center/cover;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 { font-family: 'Alex Brush', cursive; font-size: 4rem; color: #d4af37; margin: 10px 0; }
+        .sub-title { font-size: 0.9rem; letter-spacing: 4px; color: #fff; text-transform: uppercase; }
+
+        /* Konten */
+        .content { padding: 40px 20px; max-width: 500px; margin: 0 auto; }
+        .card {
+            background: #1a1a1a;
+            border-radius: 25px;
+            padding: 35px 20px;
+            margin-bottom: 30px;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+        .nama-pengantin { font-family: 'Alex Brush', cursive; font-size: 2.5rem; color: #d4af37; margin: 15px 0; }
+        .btn-maps {
+            display: inline-block;
+            padding: 12px 30px;
+            background: #d4af37;
+            color: #000;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+        
+        /* Animasi Sederhana */
+        .fade-in { animation: fadeIn 2s ease-in; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    </style>
+</head>
+<body>
+
+    <header class="fade-in">
+        <p class="sub-title">The Wedding of</p>
+        <h1>Ahmad & Septiani</h1>
+        <p>04 . 05 . 2026</p>
+        <p style="margin-top: 30px; font-style: italic; font-size: 0.8rem; opacity: 0.7;">Scroll ke bawah ↓</p>
+    </header>
+
+    <div class="content">
+        <div class="card">
+            <p>Assalamu'alaikum Wr. Wb.</p>
+            <p style="margin-top: 20px; font-size: 0.9rem;">Dengan memohon rahmat Allah SWT, kami mengundang Anda pada pernikahan kami:</p>
+            
+            <div class="nama-pengantin">Ahmad Sunardi</div>
+            <p style="font-size: 0.8rem;">Putra Bp. Edi & Ibu Manah</p>
+            
+            <div style="font-size: 2rem; color: #d4af37; margin: 10px;">&</div>
+            
+            <div class="nama-pengantin">Septiani Putri</div>
+            <p style="font-size: 0.8rem;">Putri Bp. Hermanto & Ibu Paitah</p>
+        </div>
+
+        <div class="card">
+            <h2 style="font-size: 1.5rem; color: #d4af37;">Waktu & Tempat</h2>
+            <hr style="width: 50px; margin: 15px auto; border-color: #d4af37;">
+            <p><b>Akad Nikah</b></p>
+            <p>Senin, 04 Mei 2026</p>
+            <p>09.00 WIB - Selesai</p>
+            <p style="margin-top: 15px;">Lokasi: Kediaman Mempelai Wanita</p>
+            
+            <a href="https://goo.gl/maps/xyz" class="btn-maps">Buka Google Maps</a>
+        </div>
+
+        <div class="card">
+            <h2 style="font-size: 1.5rem; color: #d4af37;">Terima Kasih</h2>
+            <p style="font-size: 0.9rem; margin-top: 10px;">Kehadiran Anda adalah kado terindah bagi kami.</p>
+        </div>
+    </div>
+
+</body>
+</html>
